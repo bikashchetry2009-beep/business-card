@@ -16,7 +16,7 @@ A responsive personal business card website built using HTML and CSS to showcase
 
 ### Mobile View
 
-[View Mobile Screenshot](Screenshots/mobile.png)
+[View Mobile Screenshot](https://github.com/bikashchetry2009-beep/business-card/blob/main/Screenshots/Mobile%20view.png)
 
 ## ✨ Features
 
