@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Card | Bikash Chetry</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="card-wrapper">
+      <article class="card">
+        <div class="profile">
+          <img
+            src="./Assets/profile-pic.jpg"
+            alt="Bikash Chetry profile photo"
+          />
+        </div>
+        <div class="info">
+          <div class="card-header">
+            <div class="heading">
+              <h1>Bikash Chetry</h1>
+              <p>bikash.chetry.2009@gmail.com</p>
+            </div>
+            <div class="desc">
+              <p>Junior Front End Developer</p>
+              <div class="buttons">
+                <a href="mailto:bikash.chetry.2009@gmail.com"
+                  >Email</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/bikash-chetry-628b75335"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="card-section">
+            <h2>About</h2>
+            <p>
+              Passionate Full Stack Developer focused on creating modern,
+              responsive, and user-friendly websites.
+            </p>
+          </div>
+          <div class="card-section">
+            <h2>Interest</h2>
+            <p>
+              Web Development, UI/UX Design, Coding, Problem Solving,
+              Technology, Innovation
+            </p>
+          </div>
+          <div class="card-action">
+            <a
+              href="https://buymeacoffee.com/bikashchetry"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Buy me a coffee</a
+            >
+          </div>
+          <div class="qr">
+            <details>
+              <summary>Share via QR</summary>
+              <img id="qr-img" alt="QR code linking to this business card" />
+            </details>
+          </div>
+        </div>
+      </article>
+    </section>
+    <script>
+      const qrImg = document.getElementById("qr-img");
+      qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(location.href)}`;
+    </script>
+  </body>
+</html>
